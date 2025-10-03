@@ -1,6 +1,6 @@
-package io.github.lory1990.quarkusdatocms.service;
+package io.github.lory1990.datocms.quarkus.service;
 
-import io.github.lory1990.datocms.dto.GetDataRequestDTO;
+import io.github.lory1990.datocms.datocms.dto.GetDataRequestDTO;
 
 import java.io.IOException;
 

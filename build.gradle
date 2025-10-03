@@ -1,6 +1,10 @@
 plugins {
     id 'java'
+    id "java-library"
     id 'io.quarkus'
+    id "maven-publish"
+    id "signing"
+    id "com.vanniktech.maven.publish" version "0.28.0"
 }
 
 repositories {
@@ -12,7 +16,7 @@ dependencies {
     implementation enforcedPlatform("${quarkusPlatformGroupId}:${quarkusPlatformArtifactId}:${quarkusPlatformVersion}")
     implementation 'io.quarkus:quarkus-arc'
     implementation 'io.quarkus:quarkus-rest'
-    'io.github.lory1990:java-datocms:0.0.13'
+    implementation 'io.github.lory1990:java-datocms:0.0.13'
     testImplementation 'io.quarkus:quarkus-junit5'
     testImplementation 'io.rest-assured:rest-assured'
 }
@@ -35,4 +39,39 @@ compileJava {
 
 compileTestJava {
     options.encoding = 'UTF-8'
+}
+
+
+mavenPublishing {
+    coordinates("io.github.lory1990", "java-datocms", version.toString())
+
+    pom {
+        name.set("DatoCMS Java Client")
+        description.set("A lightweight Java client library for interacting with the DatoCMS GraphQL API")
+        url.set("https://github.com/Lory1990/java-datocms")
+
+        licenses {
+            license {
+                name.set("MIT License")
+                url.set("https://opensource.org/licenses/MIT")
+            }
+        }
+
+        developers {
+            developer {
+                id.set("Lory1990")
+                name.set("Lorenzo De Francesco")
+                email.set("Lory1990@users.noreply.github.com")
+            }
+        }
+
+        scm {
+            connection.set("scm:git:git://github.com/Lory1990/java-datocms.git")
+            developerConnection.set("scm:git:ssh://github.com/Lory1990/java-datocms.git")
+            url.set("https://github.com/Lory1990/java-datocms")
+        }
+    }
+
+    publishToMavenCentral(com.vanniktech.maven.publish.SonatypeHost.CENTRAL_PORTAL)
+    signAllPublications()
 }

@@ -1,10 +1,10 @@
-package io.github.lory1990.quarkusdatocms.service.impl;
+package io.github.lory1990.datocms.quarkus.service.impl;
 
-import io.github.lory1990.quarkusdatocms.service.IDatoCmsService;
+import io.github.lory1990.datocms.quarkus.service.IDatoCmsService;
 import jakarta.enterprise.context.ApplicationScoped;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
-import io.github.lory1990.datocms.DatoCMSClient;
-import io.github.lory1990.datocms.dto.GetDataRequestDTO;
+import io.github.lory1990.datocms.datocms.DatoCMSClient;
+import io.github.lory1990.datocms.datocms.dto.GetDataRequestDTO;
 
 import java.io.IOException;
 
