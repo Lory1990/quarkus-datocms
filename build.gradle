@@ -43,12 +43,12 @@ compileTestJava {
 
 
 mavenPublishing {
-    coordinates("io.github.lory1990", "java-datocms", version.toString())
+    coordinates("io.github.lory1990", "quarkus-datocms", version.toString())
 
     pom {
-        name.set("DatoCMS Java Client")
+        name.set("DatoCMS Java Client for quarkus")
         description.set("A lightweight Java client library for interacting with the DatoCMS GraphQL API")
-        url.set("https://github.com/Lory1990/java-datocms")
+        url.set("https://github.com/Lory1990/quarkus-datocms")
 
         licenses {
             license {
@@ -66,9 +66,9 @@ mavenPublishing {
         }
 
         scm {
-            connection.set("scm:git:git://github.com/Lory1990/java-datocms.git")
-            developerConnection.set("scm:git:ssh://github.com/Lory1990/java-datocms.git")
-            url.set("https://github.com/Lory1990/java-datocms")
+            connection.set("scm:git:git://github.com/Lory1990/quarkus-datocms.git")
+            developerConnection.set("scm:git:ssh://github.com/Lory1990/quarkus-datocms.git")
+            url.set("https://github.com/Lory1990/quarkus-datocms")
         }
     }
 
